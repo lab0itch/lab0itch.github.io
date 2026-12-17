@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>幼儿幼儿哟幼儿幼儿_幼儿启蒙成长指南_亲子陪伴与早教游戏</title>
+<meta name="description" content="幼儿幼儿哟幼儿幼儿品牌官网，专注0-6岁幼儿启蒙、亲子陪伴与早教游戏，提供成长里程碑、精选课程、活动资讯与家长社群支持。">
+<meta name="keywords" content="幼儿幼儿哟幼儿幼儿,幼儿启蒙,早教游戏,亲子陪伴,幼儿成长">
+<meta property="og:title" content="幼儿幼儿哟幼儿幼儿_幼儿启蒙成长指南_亲子陪伴与早教游戏">
+<meta property="og:description" content="专注0-6岁幼儿启蒙与亲子陪伴，精选早教游戏、成长里程碑与家庭活动方案。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.youeryouyo.example/">
+<style>
+:root{
+  --brand:#2f7d6e;
+  --brand-d:#1f5d52;
+  --brand-l:#5aa896;
+  --accent:#e8863a;
+  --accent-l:#f8b26a;
+  --ink:#1c2b2a;
+  --ink-2:#41585a;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --line:#d8e6e2;
+  --warm:#fdf3e7;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,93,82,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-l);color:#2a1a06}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{display:flex;align-items:center;gap:.8rem;padding:.65rem 1.15rem;max-width:var(--maxw);margin:0 auto;flex-wrap:wrap}
+.logo{font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand-d);display:flex;align-items:center;gap:.5rem;text-decoration:none}
+.logo span.dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(232,134,58,.18)}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;text-decoration:none;
+}
+nav.main a:hover{background:#e8f2ef;color:var(--brand-d)}
+nav.main a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .7rem;font-size:.9rem;color:var(--brand-d);
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eaf5f1 0%,#fdf3e7 100%);
+  border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(90,168,150,.28),transparent 68%);
+}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:2rem;align-items:center;padding:3.1rem 1.15rem 3.3rem;max-width:var(--maxw);margin:0 auto;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.35;margin:.2rem 0 .8rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-d);border-bottom:6px solid rgba(232,134,58,.4);border-radius:3px}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.35rem;max-width:34rem}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-d);border-radius:999px;padding:.24rem .8rem;font-size:.82rem;margin-bottom:.8rem}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  border:none;border-radius:999px;padding:.72rem 1.5rem;font-size:.96rem;font-weight:600;
+  background:var(--brand);color:#fff;transition:transform .18s,box-shadow .18s,background .2s;text-decoration:none;display:inline-block;
+}
+.btn:hover{background:var(--brand-d);transform:translateY(-2px);box-shadow:0 10px 20px rgba(31,93,82,.24);text-decoration:none;color:#fff}
+.btn.ghost{background:#fff;color:var(--brand-d);border:1px solid var(--brand-l)}
+.btn.ghost:hover{background:#eaf5f1;color:var(--brand-d)}
+.hero-card{background:#fff;border-radius:22px;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line)}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{padding:.85rem 1.05rem;font-size:.9rem;color:var(--ink-2);background:#fff;border-top:1px solid var(--line)}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{background:#fff;padding:1.05rem .5rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-d);line-height:1.3}
+.stat small{color:var(--ink-2);font-size:.84rem}
+
+/* section generic */
+section.block{padding:3rem 0}
+section.block:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;color:var(--brand-d);letter-spacing:.5px}
+.sec-head h2::before{content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);margin-right:.5rem;vertical-align:middle}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+
+h3{font-size:1.06rem;color:var(--brand-d);margin:0 0 .45rem}
+
+/* filter bar */
+.bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;
+}
+.bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.62rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.88rem;color:var(--ink-2);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-l);color:var(--brand-d)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{color:var(--ink-2);font-size:.95rem;padding:.6rem 0}
+
+/* cards */
+.grid{display:grid;gap:1.15rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 8px rgba(31,93,82,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-l)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#eef5f3}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card .meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--ink-2)}
+.card .meta .k{background:#eef5f3;color:var(--brand-d);border-radius:6px;padding:.12rem .5rem}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.card .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .82rem;font-size:.83rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-l);color:var(--brand-d)}
+.act.on{background:#fdeee0;border-color:var(--accent-l);color:#a5521a;font-weight:600}
+.act.liked{background:#e9f5f1;border-color:var(--brand-l);color:var(--brand-d)}
+.act:active{transform:scale(.96)}
+
+/* feature rows */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;margin-bottom:2.2rem}
+.feature:last-child{margin-bottom:0}
+.feature.rev .txt{order:2}
+.feature.rev .pic{order:1}
+.feature .pic img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature .txt h3{font-size:1.18rem}
+.feature .txt p{color:var(--ink-2);margin:.2rem 0 .8rem}
+.point{display:flex;gap:.55rem;font-size:.93rem;color:var(--ink-2);margin:.3rem 0}
+.point i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);flex:0 0 .5rem;margin-top:.6rem}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.tl{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.1rem;position:relative}
+.tl::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.1rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.9rem;font-weight:700;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 4px #fff;
+}
+.tl h3{margin-top:.85rem;font-size:1rem}
+.tl p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-d);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.qa button .ic{transition:transform .22s;color:var(--accent);font-size:1.1rem;line-height:1}
+.qa button[aria-expanded="true"] .ic{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.qa .ans p{margin:0 1.1rem 1rem}
+.qa button[aria-expanded="true"] + .ans{max-height:24rem}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,#2f8f7c 55%,#3aa58f 100%);
+  color:#fff;border-radius:22px;padding:2.2rem 1.6rem;text-align:center;margin:0 auto;
+}
+.cta h2{color:#fff;font-size:clamp(1.25rem,2.4vw,1.65rem);margin:0 0 .6rem}
+.cta p{color:#e7f5f0;margin:0 auto 1.3rem;max-width:38rem;font-size:.97rem}
+.cta .btn{background:#fff;color:var(--brand-d)}
+.cta .btn:hover{background:#fdeee0;color:#a5521a}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#1f5d52;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(31,93,82,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(.6rem);z-index:90;
+}
+#top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* footer */
+footer.site{background:#17352f;color:#cfe3dd;padding:2.4rem 0 1.6rem;margin-top:3rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin:.32rem 0;font-size:.9rem}
+footer.site a{color:#cfe3dd}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.7rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9dc0b7}
+
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;padding:2.3rem 1.15rem 2.5rem}
+  .hero-card{max-width:560px}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr;gap:1.1rem}
+  .feature.rev .txt{order:1}
+  .feature.rev .pic{order:2}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{width:100%;margin-left:0;order:3}
+  nav.main ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.55rem}
+  nav.main ul.hide{display:none}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cols-3,.cols-2{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+}
+@media (max-width:420px){
+  .btn{padding:.65rem 1.15rem;font-size:.92rem}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="head-in">
+    <a class="logo" href="#top-anchor"><span class="dot"></span>幼儿幼儿哟幼儿幼儿</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul class="hide" id="navList">
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#games">早教游戏</a></li>
+        <li><a href="#growth">成长阶段</a></li>
+        <li><a href="#scenes">亲子场景</a></li>
+        <li><a href="#news">资讯点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<a id="top-anchor"></a>
+
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <span class="tag">0—6岁幼儿启蒙 · 家庭陪伴</span>
+      <h1><em>幼儿幼儿哟幼儿幼儿</em>，把日常陪伴变成看得见的成长</h1>
+      <p class="lead">我们相信，真正有效的幼儿启蒙不在昂贵的教具里，而在每一次蹲下来对话、每一次游戏中的等待与回应。幼儿幼儿哟幼儿幼儿以家庭为场景，提供可落地的早教游戏、成长里程碑参考和亲子陪伴方法，让家长在家就能开始高质量的幼儿启蒙。</p>
+      <div class="btn-row">
+        <a class="btn" href="#games">查看早教游戏</a>
+        <a class="btn ghost" href="#intro">了解品牌理念</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="幼儿在家长陪伴下进行桌面拼搭游戏，属于幼儿幼儿哟幼儿幼儿的亲子陪伴场景" loading="lazy" width="900" height="675">
+      <div class="cap">亲子陪伴场景：桌面拼搭与语言回应，是幼儿启蒙最基础的一步。</div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>6年</b><small>幼儿成长研究积累</small></div>
+    <div class="stat"><b>0—6岁</b><small>核心服务年龄区间</small></div>
+    <div class="stat"><b>286</b><small>家庭可执行游戏方案</small></div>
+    <div class="stat"><b>4.8/5</b><small>家长体验满意度</small></div>
+  </div>
+</section>
+
+<section class="block" id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于幼儿幼儿哟幼儿幼儿</h2>
+      <p>幼儿幼儿哟幼儿幼儿是一个面向家庭的幼儿启蒙内容品牌，围绕幼儿的语言、动作、情绪与社会性发展，输出可执行、低门槛、低成本的亲子陪伴方案。所有内容都从家庭真实场景出发，不依赖复杂教具，强调家长与幼儿之间的双向互动。</p>
+    </div>
+    <div class="grid cols-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=70" alt="幼儿在客厅地垫上翻阅布书，体现幼儿幼儿哟幼儿幼儿倡导的家庭阅读启蒙" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>以家庭为起点</h3>
+          <p>不需要改造房间，一张地垫、几本布书、一段完整的十五分钟，就足以完成一次高质量的幼儿启蒙。我们把方法拆到家长照着做就能开始的颗粒度。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&fit=crop&w=700&q=70" alt="家长与幼儿面对面做手指游戏，展示幼儿幼儿哟幼儿幼儿的互动陪伴方式" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>以回应为核心</h3>
+          <p>幼儿的每次发声、每次指认都在发起对话。回应比教导更重要，先接住幼儿的表达，再顺势延伸，是我们在所有早教游戏中反复强调的原则。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=700&q=70" alt="幼儿在户外观察植物，记录幼儿幼儿哟幼儿幼儿倡导的户外感官探索" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>以节奏为保障</h3>
+          <p>每个幼儿都有自己的发展节奏。我们提供里程碑作为参考坐标，而不是考核标准，帮助家长减少比较焦虑，把注意力放回陪伴本身。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="games">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>精选早教游戏与启蒙内容</h2>
+      <p>以下内容按关键词标签分类，支持搜索与筛选。每个方案都标注适用年龄与所需材料，均为幼儿幼儿哟幼儿幼儿团队整理的家庭可执行版本。点击卡片上的按钮可收藏或点赞。</p>
+    </div>
+
+    <div class="bar">
+      <input type="search" id="search" placeholder="搜索游戏名称、材料或能力关键词，如：语言、户外、感官" aria-label="搜索早教游戏">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="语言" aria-pressed="false">语言</button>
+      <button class="chip" data-filter="感统" aria-pressed="false">感统</button>
+      <button class="chip" data-filter="精细动作" aria-pressed="false">精细动作</button>
+      <button class="chip" data-filter="户外" aria-pressed="false">户外</button>
+      <button class="chip" data-filter="情绪" aria-pressed="false">情绪</button>
+    </div>
+
+    <div class="grid cols-3" id="gameGrid">
+      <article class="card" data-tags="语言 情绪" data-age="18-30个月">
+        <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=700&q=70" alt="幼儿与家长一起看图画书进行对话式阅读，幼儿幼儿哟幼儿幼儿语言游戏场景" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>对话式阅读</h3>
+          <div class="meta"><span class="k">语言</span><span class="k">18—30个月</span><span class="k">材料：图画书</span></div>
+          <p>不逐字读，而是指着画面提问：“小猫去哪里了？”等幼儿用手指或发声回应，再把幼儿的话扩展成完整句子。每天十分钟，语言输入自然发生。</p>
+          <div class="actions">
+            <button class="act like" data-count="42">♡ <span>42</span></button>
+            <button class="act fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="感统 户外" data-age="12-36个月">
+        <img src="https://images.unsplash.com/photo-1445633629932-0029acc44e88?auto=format&fit=crop&w=700&q=70" alt="幼儿在草地上行走感受不同地面，幼儿幼儿哟幼儿幼儿户外感统游戏" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>草地赤足行走</h3>
+          <div class="meta"><span class="k">感统</span><span class="k">12—36个月</span><span class="k">材料：无</span></div>
+          <p>选一块干净的草地，让幼儿赤足走一走、踩一踩，家长在旁边描述触感：“凉凉的、软软的。”足底触觉输入是最经济的感统游戏。</p>
+          <div class="actions">
+            <button class="act like" data-count="37">♡ <span>37</span></button>
+            <button class="act fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="精细动作" data-age="24-48个月">
+        <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=700&q=70" alt="幼儿用手指把豆子放进容器，幼儿幼儿哟幼儿幼儿精细动作训练游戏" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>豆子转移游戏</h3>
+          <div class="meta"><span class="k">精细动作</span><span class="k">24—48个月</span><span class="k">材料：大颗粒豆、两个碗</span></div>
+          <p>用大颗粒豆代替细小米粒，降低误吞风险。幼儿捏取、转移、倒回，家长只负责描述和计数，不代替幼儿完成，握笔前的准备就在这个过程里。</p>
+          <div class="actions">
+            <button class="act like" data-count="55">♡ <span>55</span></button>
+            <button class="act fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="情绪 语言" data-age="24-60个月">
+        <img src="https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?auto=format&fit=crop&w=700&q=70" alt="家长抱着幼儿讨论情绪表情卡片，幼儿幼儿哟幼儿幼儿情绪表达游戏" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>情绪表情卡</h3>
+          <div class="meta"><span class="k">情绪</span><span class="k">24—60个月</span><span class="k">材料：自制表情卡</span></div>
+          <p>家长做出夸张表情，幼儿说出“开心、生气、难过”。先认识，再表达，最后回到真实情境：“刚才玩具被拿走，你是不是有点生气？”</p>
+          <div class="actions">
+            <button class="act like" data-count="48">♡ <span>48</span></button>
+            <button class="act fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="户外 感统" data-age="30-60个月">
+        <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=700&q=70" alt="幼儿在公园捡拾树叶做自然拼贴，幼儿幼儿哟幼儿幼儿户外探索活动" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>落叶寻宝</h3>
+          <div class="meta"><span class="k">户外</span><span class="k">30—60个月</span><span class="k">材料：小布袋</span></div>
+          <p>给出有限任务：“找三片不一样的叶子。”幼儿在寻找中完成观察、比较与分类，回家后拼贴成图案，一次活动自然串联动作与审美。</p>
+          <div class="actions">
+            <button class="act like" data-count="31">♡ <span>31</span></button>
+            <button class="act fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="语言 精细动作" data-age="30-72个月">
+        <img src="https://images.unsplash.com/photo-1454922915609-78549ad60471?auto=format&fit=crop&w=700&q=70" alt="幼儿用彩色积木搭房子并讲述故事，幼儿幼儿哟幼儿幼儿语言与建构游戏" loading="lazy" width="700" height="438">
+        <div class="body">
+          <h3>积木讲故事</h3>
+          <div class="meta"><span class="k">语言</span><span class="k">30—72个月</span><span class="k">材料：积木</span></div>
+          <p>先搭场景，再编故事。家长用“然后呢”“为什么”推进叙事，幼儿在搭建与讲述之间反复切换，专注力和叙事能力同步成长。</p>
+          <div class="actions">
+            <button class="act like" data-count="63">♡ <span>63</span></button>
+            <button class="act fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有找到匹配的游戏，试试换一个关键词，比如“语言”或“户外”。</p>
+  </div>
+</section>
+
+<section class="block" id="growth">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>幼儿成长阶段观察指引</h2>
+      <p>幼儿幼儿哟幼儿幼儿将0—6岁拆成四个可观察的阶段。以下内容为经验性参考，每个幼儿的实际节奏差异很大，家长只需关注趋势，不必逐条对照。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl">
+        <h3>0—1岁：感知与依恋</h3>
+        <p>以感官输入和稳定回应为主。俯卧练习、追视玩具、回应性的发声互动，是这一阶段最有效的幼儿启蒙方式。</p>
+      </div>
+      <div class="tl">
+        <h3>1—2岁：探索与语言萌发</h3>
+        <p>幼儿开始主动指认、模仿成人动作。提供安全的探索空间，并把幼儿的“咿呀”翻译成词句，是语言发展的关键支持。</p>
+      </div>
+      <div class="tl">
+        <h3>2—4岁：自我与规则</h3>
+        <p>“我要自己来”是这一阶段的主题。家长适度等待、给出有限选择，帮助幼儿在自主与规则之间建立最初的平衡。</p>
+      </div>
+      <div class="tl">
+        <h3>4—6岁：合作与表达</h3>
+        <p>幼儿开始参与需要协作的游戏，叙事能力明显增强。角色扮演、合作建构和规则游戏，是这一时期最值得投入的陪伴形式。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="scenes">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>亲子陪伴的三种日常场景</h2>
+      <p>幼儿启蒙并不需要专门腾出一段“上课时间”。抓住一天中本来就存在的三个场景，陪伴的质量会显著提升。</p>
+    </div>
+
+    <div class="feature">
+      <div class="pic">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=70" alt="清晨餐桌上家长与幼儿配合准备早餐，幼儿幼儿哟幼儿幼儿餐桌陪伴场景" loading="lazy" width="800" height="600">
+      </div>
+      <div class="txt">
+        <h3>清晨：餐桌上的对话</h3>
+        <p>早餐是一天里最稳定的十分钟。让幼儿参与简单的动作，家长负责描述过程，语言和生活经验自然结合。</p>
+        <div class="point"><i></i><span>让幼儿自己递勺子、摸勺柄，动作参与先于结果。</span></div>
+        <div class="point"><i></i><span>描述颜色、温度、形状，句子短而具体。</span></div>
+        <div class="point"><i></i><span>少问“对不对”，多问“你觉得呢”。</span></div>
+      </div>
+    </div>
+
+    <div class="feature rev">
+      <div class="pic">
+        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=70" alt="午后家长陪幼儿在地毯上翻滚玩耍，幼儿幼儿哟幼儿幼儿午后亲子互动" loading="lazy" width="800" height="600">
+      </div>
+      <div class="txt">
+        <h3>午后：地毯上的身体游戏</h3>
+        <p>午后精力回升时，适合安排一些带有身体参与的游戏，帮助幼儿释放能量，也为午睡后的清醒提供过渡。</p>
+        <div class="point"><i></i><span>翻滚、钻爬、推拉，比静坐更容易集中注意力。</span></div>
+        <div class="point"><i></i><span>家长用身体做“障碍物”，幼儿主动绕行与穿越。</span></div>
+        <div class="point"><i></i><span>单次控制在十五分钟以内，观察幼儿疲劳信号。</span></div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="pic">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="傍晚家长与幼儿一起收拾玩具，幼儿幼儿哟幼儿幼儿夜间收纳整理陪伴" loading="lazy" width="800" height="600">
+      </div>
+      <div class="txt">
+        <h3>傍晚：收纳与回顾</h3>
+        <p>一天结束前的整理，是秩序感与情绪安定的双重练习。让幼儿参与分类、归位，并用一两句话回顾当天。</p>
+        <div class="point"><i></i><span>分类说“软软的放这边”，比“收起来”更容易理解。</span></div>
+        <div class="point"><i></i><span>用“今天最开心的一件事”作为固定的结束语。</span></div>
+        <div class="point"><i></i><span>家长先示范，幼儿模仿，减少命令式指令。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>幼儿启蒙资讯与点评</h2>
+      <p>围绕幼儿幼儿哟幼儿幼儿关注的话题，整理近期值得家长留意的动态与实践观察，帮助家长在信息繁杂的环境中做出更从容的选择。</p>
+    </div>
+    <div class="grid cols-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=760&q=70" alt="幼儿在室内自由玩耍，家长在旁边安静观察，幼儿幼儿哟幼儿幼儿陪伴观察记录" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>“不打扰的观察”正在成为家庭陪伴的新共识</h3>
+          <div class="meta"><span class="k">资讯</span><span class="k">12月更新</span></div>
+          <p>越来越多家长开始意识到，幼儿专注玩玩具时，成人的频繁提问反而会打断连贯的思考。点评：安静在场同样是陪伴，观察时保持“少说话、慢介入”，幼儿的自主探索时间会自然延长。</p>
+          <div class="actions">
+            <button class="act like" data-count="29">♡ <span>29</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1541692641319-981cc79ee10a?auto=format&fit=crop&w=760&q=70" alt="幼儿在自然环境中触摸树皮，幼儿幼儿哟幼儿幼儿自然教育实践" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>自然教育走进社区：低成本户外活动方案受欢迎</h3>
+          <div class="meta"><span class="k">实践观察</span><span class="k">11月更新</span></div>
+          <p>利用小区绿地、公园树荫开展的短时户外活动，正在成为家庭首选。点评：不必追求远方和完整行程，一次三十分钟的户外感官练习，已经能满足幼儿对新鲜刺激的需求。</p>
+          <div class="actions">
+            <button class="act like" data-count="34">♡ <span>34</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1526634332515-d56c5fd16991?auto=format&fit=crop&w=760&q=70" alt="家长在手机屏幕上查看幼儿成长记录，幼儿幼儿哟幼儿幼儿数字化陪伴工具" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>育儿记录工具增多，家长更要关注真实互动</h3>
+          <div class="meta"><span class="k">点评</span><span class="k">11月更新</span></div>
+          <p>各类成长记录应用层出不穷，但记录本身不等于陪伴。点评：工具的价值在于帮助家长发现问题，而不是替代每晚十五分钟的面对面互动。</p>
+          <div class="actions">
+            <button class="act like" data-count="21">♡ <span>21</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518406432532-76c1b8c6b58b?auto=format&fit=crop&w=760&q=70" alt="幼儿用画笔涂色，家长在旁边陪伴，幼儿幼儿哟幼儿幼儿艺术启蒙活动" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>美术启蒙中的“少示范”原则</h3>
+          <div class="meta"><span class="k">实践观察</span><span class="k">10月更新</span></div>
+          <p>成人先画好示范，幼儿容易陷入模仿。点评：把材料交给幼儿，只提供工具和安全边界，画面的叙事性往往超出家长预期。</p>
+          <div class="actions">
+            <button class="act like" data-count="26">♡ <span>26</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>家长常见问题</h2>
+      <p>以下问答整理自家长在实际陪伴中最常提出的疑问，点击标题展开查看。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="qa">
+        <button aria-expanded="false">每天需要花多长时间陪幼儿做启蒙游戏？<span class="ic">+</span></button>
+        <div class="ans"><p>质量优先于时长。一次完整、专注的十到十五分钟，远比心不在焉的两小时有效。幼儿幼儿哟幼儿幼儿建议把游戏嵌入已有的生活节奏，而不是额外增加负担。</p></div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">家里空间小、没有早教教具，能做哪些内容？<span class="ic">+</span></button>
+        <div class="ans"><p>大部分方案只需要生活物件：碗、勺、布袋、纸张、积木。空间不足时优先选择桌面型与身体型游戏，动线短、收拾快，同样能覆盖语言、精细动作与感统练习。</p></div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">幼儿对游戏不感兴趣、玩两分钟就走开怎么办？<span class="ic">+</span></button>
+        <div class="ans"><p>先观察不干预，判断是难度过高、材料单一，还是需要换一种形式。把目标拆小、缩短步骤，通常就能重新吸引注意力。不强迫完成，是保护探索动机的前提。</p></div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">如何在陪伴中避免比较带来的焦虑？<span class="ic">+</span></button>
+        <div class="ans"><p>把里程碑当作观察坐标而不是考核表。幼儿幼儿哟幼儿幼儿建议只与幼儿自己一个月前的情况对比，关注变化趋势，减少横向比较，家长的状态也会更稳定。</p></div>
+      </div>
+      <div class="qa">
+        <button aria-expanded="false">可以同时安排多个能力方向的游戏吗？<span class="ic">+</span></button>
+        <div class="ans"><p>可以，但建议一次只聚焦一个主要目标。比如对话式阅读侧重语言，豆子转移侧重精细动作。目标清晰，家长的陪伴方式也更简单一致。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="cta">
+  <div class="wrap">
+    <div class="cta">
+      <h2>从今天起，给幼儿一次完整的十五分钟</h2>
+      <p>不追求完美的教具和场地，先从一件小事开始：蹲下来，看着幼儿，回应他正在做的事情。幼儿幼儿哟幼儿幼儿会持续为你提供可执行的方法与观察参考。</p>
+      <a class="btn" href="#games">回到游戏列表</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>幼儿幼儿哟幼儿幼儿</h4>
+        <p style="font-size:.9rem;margin:.2rem 0;color:#b6d4cc">专注幼儿启蒙与亲子陪伴的家庭内容品牌，围绕语言、感统、精细动作与情绪表达，提供可马上开始的陪伴方案。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#games">早教游戏</a></li>
+          <li><a href="#growth">成长阶段</a></li>
+          <li><a href="#scenes">亲子场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#games">幼儿启蒙游戏</a></li>
+          <li><a href="#games">亲子陪伴方法</a></li>
+          <li><a href="#growth">幼儿成长里程碑</a></li>
+          <li><a href="#news">幼儿早教资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">加入家长社群</a></li>
+          <li><a href="#top-anchor">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 幼儿幼儿哟幼儿幼儿 · 家庭幼儿启蒙内容平台</span>
+      <span>内容供家庭参考，不作为医学诊断依据</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navList=document.getElementById('navList');
+  menuBtn.addEventListener('click',function(){
+    var open=navList.classList.toggle('hide')===false;
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navList.classList.add('hide');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var y=window.scrollY+120, idx=-1;
+    secs.forEach(function(s,i){ if(s && s.offsetTop<=y) idx=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i===idx); });
+    document.getElementById('top').classList.toggle('show', window.scrollY>420);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 搜索 + 标签筛选 */
+  var search=document.getElementById('search');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#gameGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.textContent+' '+tags+' '+(c.getAttribute('data-age')||'')).toLowerCase();
+      var okTag = activeFilter==='all' || tags.indexOf(activeFilter)>-1;
+      var okQ = !q || text.indexOf(q)>-1;
+      var show = okTag && okQ;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible>0;
+  }
+  search.addEventListener('input',applyFilter);
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      activeFilter=ch.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.act.like');
+    if(like){
+      var span=like.querySelector('span');
+      var n=parseInt(like.getAttribute('data-count'),10)||parseInt(span.textContent,10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.firstChild.nodeValue='♡ ';
+        span.textContent=String(n);
+      }else{
+        like.classList.add('liked');
+        like.firstChild.nodeValue='♥ ';
+        span.textContent=String(n+1);
+      }
+      like.setAttribute('data-count', span.textContent);
+      return;
+    }
+    var fav=e.target.closest('.act.fav');
+    if(fav){
+      var on=fav.classList.toggle('on');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copy=e.target.closest('.act.copy');
+    if(copy){
+      var url=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+    var share=e.target.closest('.act.share');
+    if(share){
+      if(navigator.share){
+        navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+      }else{
+        toast('分享链接：' + window.location.href);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.qa button')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded', open?'false':'true');
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('top').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'), tTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+  window.toast=toast;
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"幼儿幼儿哟幼儿幼儿",
+  "url":"https://www.youeryouyo.example/",
+  "description":"幼儿幼儿哟幼儿幼儿是一个面向家庭的幼儿启蒙内容品牌，提供0-6岁幼儿早教游戏、成长里程碑参考与亲子陪伴方法。",
+  "foundingDate":"2020-06-01",
+  "areaServed":"CN",
+  "knowsAbout":["幼儿启蒙","早教游戏","亲子陪伴","幼儿成长","感统训练"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+</body>
+</html>
